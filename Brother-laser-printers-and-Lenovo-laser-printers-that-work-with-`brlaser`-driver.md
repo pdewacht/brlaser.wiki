@@ -1,5 +1,3 @@
-# Brother laser printers and Lenovo laser printers that work with `brlaser` driver
-
 To add your printer, create an issue first, then add your printer with the issue number.
 
 This driver has been reported to work with these **monochrome laser printers**:
