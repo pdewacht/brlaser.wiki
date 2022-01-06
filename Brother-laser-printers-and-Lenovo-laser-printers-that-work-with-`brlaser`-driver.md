@@ -37,7 +37,7 @@ This driver has been reported to work with these **monochrome laser printers**:
 - Brother DCP-T500W, #98 
 - Brother DCP-T710W, #88 
 
-  ## Brother HL-1 series
+## Brother HL-1 series
 - Brother HL-1110 
 - Brother HL-1200
 - Brother HL-1202
