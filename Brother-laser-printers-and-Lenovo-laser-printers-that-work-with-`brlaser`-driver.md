@@ -1,11 +1,12 @@
 To add your printer, create an issue first, then add your printer with the issue number.
 
-This driver has been reported to work with these **monochrome laser printers**:
+The `brlaser` driver has been reported to work with these **monochrome laser printers**:
 
 ## Brother DCP-1 series
 - Brother DCP-1510 
 - Brother DCP-1512, #49
-- Brother DCP-1600 
+- Brother DCP-1600
+- Brother DCP-1612W [#92](https://github.com/pdewacht/brlaser/pull/92#issuecomment-941069398)
  
 ## Brother DCP-7 series
 - Brother DCP-7020, #141 
