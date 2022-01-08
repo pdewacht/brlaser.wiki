@@ -41,7 +41,7 @@ This driver has been reported to work with these **monochrome laser printers**:
 - Brother HL-1110 
 - Brother HL-1200
 - Brother HL-1202
-- Brother HL-1210W , #40
+- Brother HL-1210W, #40
 
 ## Brother HL-2 series
 - Brother HL-2030 
@@ -55,14 +55,14 @@ This driver has been reported to work with these **monochrome laser printers**:
 - Brother HL-2240D, #143 
 - Brother HL-2250DN, #101 
 - Brother HL-2270DW 
-- Brother HL-2280DW works, #128 
+- Brother HL-2280DW, #128 
 
 ## Brother  HL-3 series
 
 ## Brother  HL-5 series
 - Brother HL-5030 
 - Brother HL5040, #94 
-- Brother HL-5250DN doesn't work, #119 
+- **Doesn't work** Brother HL-5250DN, #119 
  
 ## Brother  HL-6 series
 ## Brother  HL-7 series
