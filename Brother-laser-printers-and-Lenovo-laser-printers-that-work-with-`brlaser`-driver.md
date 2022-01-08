@@ -6,7 +6,8 @@ The `brlaser` driver has been reported to work with these **monochrome laser pri
 - Brother DCP-1510 
 - Brother DCP-1512, #49
 - Brother DCP-1600
-- Brother DCP-1612W [#92](https://github.com/pdewacht/brlaser/pull/92#issuecomment-941069398)
+- **Doesn't work** Brother DCP-1610W, #76
+- Brother DCP-1612W, [#92](https://github.com/pdewacht/brlaser/pull/92#issuecomment-941069398)
  
 ## Brother DCP-7 series
 - Brother DCP-7020, #141 
