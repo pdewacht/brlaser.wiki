@@ -59,6 +59,7 @@ The `brlaser` driver has been reported to work with these **monochrome laser pri
 - Brother HL-2280DW, #128 
 
 ## Brother  HL-3 series
+- **Doesn't work** Brother HL-3040CN, #146
 
 ## Brother  HL-5 series
 - Brother HL-5030 
