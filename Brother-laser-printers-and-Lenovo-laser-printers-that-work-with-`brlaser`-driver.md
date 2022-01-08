@@ -4,7 +4,7 @@ This driver has been reported to work with these **monochrome laser printers**:
 
 ## Brother DCP-1 series
 - Brother DCP-1510 
-- Brother DCP-1512 , #49
+- Brother DCP-1512, #49
 - Brother DCP-1600 
  
 ## Brother DCP-7 series
@@ -46,14 +46,14 @@ This driver has been reported to work with these **monochrome laser printers**:
 ## Brother HL-2 series
 - Brother HL-2030 
 - Brother HL-2130, #131
-- Brother HL-2130 works, #63 
+- Brother HL-2130, #63 
 - Brother HL-2140 
-- Brother HL-2150 series?, #69 
+- Brother HL-2150, #69 
 - Brother HL-2220 
-- Brother HL-2230 works!, #147 
+- Brother HL-2230, #147 
 - Brother HL-2240D, #121 
-- Brother HL-2240D works, #143 
-- Brother HL-2250DN Works, #101 
+- Brother HL-2240D, #143 
+- Brother HL-2250DN, #101 
 - Brother HL-2270DW 
 - Brother HL-2280DW works, #128 
 
@@ -101,7 +101,7 @@ This driver has been reported to work with these **monochrome laser printers**:
 - Brother MFC-7840W
  
 ## Brother  MFC-8 series
-- Brother MFC-8710 DW, #50 
+- Brother MFC-8710DW, #50 
 - Brother MFC-8860DN, #129 
  
 ## Brother  MFC-9 series
