@@ -74,7 +74,7 @@ The `brlaser` driver has been reported to work with these **monochrome laser pri
 ## Brother HL-L2 series
 - Brother HL-L2300D 
 - Brother HL-L2305W, #112 
-- Brother HL-L2310D, #79 
+- Brother HL-L2310D, #79, #108, #151 
 - Brother HL-L2320D 
 - Brother HL-L2340D 
 - Brother HL-L2350DW, #120 
