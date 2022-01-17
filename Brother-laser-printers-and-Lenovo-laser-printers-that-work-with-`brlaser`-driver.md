@@ -127,6 +127,9 @@ The `brlaser` driver has been reported to work with these **monochrome laser pri
 ## Brother  MFC-T series
 - **Doesn't work** Brother MFC-T910DW, #110 (not a laser printer)
  
+## Fuji Xerox
+- FujiXerox DocuPrint P265 DW, #150 
+
 ## Lenovo
 - Lenovo LJ2650DN, #142
 - Lenovo M7605D
